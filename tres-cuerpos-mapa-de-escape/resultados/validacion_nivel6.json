@@ -1,0 +1,21 @@
+{
+  "nivel_malla": 6,
+  "puntos_malla": 4938,
+  "puntos_en_hojas_uniformes": 596,
+  "discrepancias": 235,
+  "fraccion_discrepante": 0.39429530201342283,
+  "por_nivel_de_hoja": {
+    "3": {
+      "puntos": 286,
+      "discrepancias": 143
+    },
+    "4": {
+      "puntos": 174,
+      "discrepancias": 72
+    },
+    "5": {
+      "puntos": 136,
+      "discrepancias": 20
+    }
+  }
+}
